@@ -1,0 +1,1 @@
+Copy these four SVG files into the existing assets/ directory in your Netronixbd profile repository. Keep your existing netronix-hero.gif and network-architecture.svg files. The updated README references these new SVG diagrams.
