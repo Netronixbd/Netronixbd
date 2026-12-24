@@ -639,8 +639,4 @@ Areas I continue to explore and improve:
   <br />
   <sub>Engineering mindset: Understand deeply. Build carefully. Operate reliably.</sub>
 </div>
-'''
 
-path = Path("/mnt/data/README-ADVANCED.md")
-path.write_text(readme, encoding="utf-8")
-print(f"Created {path} | {len(readme.splitlines())} lines | {path.stat().st_size:,} bytes")
